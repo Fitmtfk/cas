@@ -1,10 +1,10 @@
 {
-    "version": "12.1.4",
+    "version": "12.1.4.4",
     "description": "Galgame翻译器，支持HOOK、OCR、剪贴板等。Visual Novel Translator , support HOOK / OCR / clipboard",
     "homepage": "https://lunatranslator.org/",
     "license": "GPL-3.0",
-    "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4/LunaTranslator_x64.zip",
-    "hash": "5e3cfaf4cec5084e4101220486c30c59178bd6f8c90ce4d1aa6aa6c36073001c",
+    "url": "https://github.com/HIllya51/LunaTranslator/releases/download/v12.1.4.4/LunaTranslator_x64.zip",
+    "hash": "1ce39483a1b31c1e01eb3ed3c9c913b31453801664aedc0715858ed6b80c9fdb",
     "extract_dir": "LunaTranslator_x64",
     "shortcuts": [
         [
