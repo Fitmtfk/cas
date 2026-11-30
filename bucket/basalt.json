@@ -1,10 +1,10 @@
 {
-    "version": "0.5.7",
+    "version": "0.6.0",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
     "homepage": "https://github.com/jesdga95/basalt",
     "license": "MIT",
-    "url": "https://github.com/jesdga95/basalt/releases/download/v0.5.7/basalt-v0.5.7-windows-x64.zip",
-    "hash": "dfb71d0a91b114a2969d44524dcd85fcb0547e2ffadb2f5b3499885218122881",
+    "url": "https://github.com/jesdga95/basalt/releases/download/v0.6.0/basalt-v0.6.0-windows-x64.zip",
+    "hash": "73fdf4115fc74a3271b5afbc4b29b84c2455e414db86bd04ea22c175702641d3",
     "checkver": {
         "url": "https://api.github.com/repos/jesdga95/basalt/releases",
         "regex": "(?sm)browser_download_url.*?releases/download/v([\\d.]+)/(?<file>basalt-v([\\d.]+)-windows-x64.zip)"
