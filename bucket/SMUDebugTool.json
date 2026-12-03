@@ -1,13 +1,13 @@
 {
-    "version": "1.44",
+    "version": "1.45",
     "description": "A dedicated tool to help write/read various parameters of Ryzen-based systems, such as manual overclock, SMU, PCI, CPUID, MSR and Power Table. ",
     "homepage": "https://github.com/irusanov/SMUDebugTool",
     "license": {
         "identifier": "GPL-3.0",
         "url": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
-    "url": "https://github.com/irusanov/SMUDebugTool/releases/download/v1.44/SMUDebugTool_v1.44.zip",
-    "hash": "4e9cf62b661096f067ab5c3ef01846c36d5bb0a6fcc8d4d87cf7f78cfd5bc7f0",
+    "url": "https://github.com/irusanov/SMUDebugTool/releases/download/v1.45/SMUDebugTool_v1.45.zip",
+    "hash": "9022b1604d6239dc21d97839c6d14575c0ff9e7d081ecbff73f5fbafe08593e4",
     "shortcuts": [
         [
             "SMUDebugTool.exe",
