@@ -1,9 +1,9 @@
 {
-    "version": "5.16.1",
+    "version": "6.0.0",
     "license": "LGPL-3.0-only",
     "homepage": "https://github.com/MaaXYZ/MaaFramework",
-    "url": "https://github.com/MaaXYZ/MaaFramework/releases/download/v5.16.1/MAA-android-aarch64-v5.16.1.zip",
-    "hash": "71e6f1a81e432d64cd62e780977c66d8307e230a0b6faebee252b0195f6a841c",
+    "url": "https://github.com/MaaXYZ/MaaFramework/releases/download/v6.0.0/MAA-android-aarch64-v6.0.0.zip",
+    "hash": "4135762ec087f90e672a1a22a063c9c9bf5d487b85183975d7d805b36bb3a86f",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/MaaXYZ/MaaFramework/releases/download/v$version/MAA-android-aarch64-v$version.zip"
