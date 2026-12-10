@@ -1,10 +1,10 @@
 {
-    "version": "0.2.0-rc12",
+    "version": "0.2.0-rc15",
     "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
     "homepage": "https://github.com/aoci-spec/aoci-code",
     "license": "MIT",
-    "url": " https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc12/aoci_0.2.0-rc12_windows_amd64.zip",
-    "hash": "fb6f5f912ad3715a7851df646ce37010c6bc03801c0f8139ff862c81ed24b95b",
+    "url": " https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc15/aoci_0.2.0-rc15_windows_amd64.zip",
+    "hash": "a693938703fe63bc9cfc0852913cd47ef6ac090cc4ad940b1bacf9c6093f66b8",
     "bin": "aoci.exe",
     "checkver": {
         "url": "https://api.github.com/repos/aoci-spec/aoci-code/releases",
