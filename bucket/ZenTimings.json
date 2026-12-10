@@ -1,14 +1,14 @@
 {
-    "version": "143.751",
+    "version": "143.791",
     "description": "A free, simple and lightweight app for monitoring memory timings on Ryzen platform. ",
     "homepage": "https://github.com/irusanov/ZenTimings",
     "license": {
         "identifier": "GPL-3.0",
         "url": "https://www.gnu.org/licenses/gpl-3.0.html"
     },
-    "url": "https://github.com/irusanov/ZenTimings/releases/download/v143.751/ZenTimings_v143.751_beta.zip",
-    "hash": "7bc05df10a5f1a6425ee04378843cc224bdb929541fff78427b1fd917c8a9a7c",
-    "extract_dir": "ZenTimings_v143.751",
+    "url": "https://github.com/irusanov/ZenTimings/releases/download/v143.791/ZenTimings_v143.791.zip",
+    "hash": "e3ba2ff40d2bf66680d974158842a3682a8b22256e11433225ee72102e1b3968",
+    "extract_dir": "ZenTimings_v143.791",
     "shortcuts": [
         [
             "ZenTimings.exe",
