@@ -1,10 +1,10 @@
 {
-    "version": "2.1.3",
+    "version": "2.2.0",
     "license": "MIT",
     "homepage": "https://github.com/kqcoxn/MaaPipelineEditor",
     "depends": "MaaFramework",
-    "url": "https://github.com/kqcoxn/MaaPipelineEditor/releases/download/v2.1.3/mpelb-windows-amd64.exe",
-    "hash": "e19ca120e29ece046ef7f99675949f1049316366aee72490e7214ee9ee9d1162",
+    "url": "https://github.com/kqcoxn/MaaPipelineEditor/releases/download/v2.2.0/mpelb-windows-amd64.exe",
+    "hash": "fc9af1254dbfcfa73ed9d66d5f072ac8fdb44c405db9a5942fb163a3ede954ee",
     "pre_install": "Rename-Item \"$dir\\mpelb-windows-amd64.exe\" \"mpelb.exe\" -Force",
     "post_install": [
         "Write-Host `n\"Init runtime.\"",
