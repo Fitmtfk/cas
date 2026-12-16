@@ -1,10 +1,10 @@
 {
-    "version": "2026-12-13.5",
+    "version": "2026-12-16.2",
     "description": "One line of NInfer for the Blackwell, Ada Lovelace, Ampere, Turing and Volta NVIDIA GPUs, consolidated from the forks that carry it: GGUF block formats, ternary Bonsai 2, device route profiles, MTP and DFlash2.",
     "homepage": "https://github.com/iamwavecut/ninfer-all",
     "license": "Apache-2.0",
-    "url": "https://github.com/iamwavecut/ninfer-all/releases/download/2026-12-13.5/ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-beb43bf534f6.7z.001#001",
-    "hash": "071f0b3dfb16c1c1c79fb54fe60d84ba541be836fa3d739938929e463781b2de",
+    "url": "https://github.com/iamwavecut/ninfer-all/releases/download/2026-12-16.2/ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-5ed7be7665e0.7z.001#001",
+    "hash": "c4103db82a2345a5de84d5677cc70a5bc9676b56dab6f1b173c1c4d3d9d9969c",
     "installer": {
         "script": [
             "$tempdir = Join-Path $dir \"temp\"",
@@ -12,7 +12,7 @@
             "Move-Item -Path \"$dir\\*.7z.001#001\" -Destination \"$tempdir\\source.7z.001\" -Force",
             "Write-Host `n\"Start downloading the remaining part of the compressed archive.\"",
             "$dlFile = 'source.7z.002'",
-            "Invoke-CachedDownload $app ${version}\"_7z_002\" \"https://github.com/iamwavecut/ninfer-all/releases/download/2026-12-13.5/ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-beb43bf534f6.7z.002\" \"$tempdir\\$dlFile\"",
+            "Invoke-CachedDownload $app ${version}\"_7z_002\" \"https://github.com/iamwavecut/ninfer-all/releases/download/2026-12-16.2/ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-5ed7be7665e0.7z.002\" \"$tempdir\\$dlFile\"",
             "7z x \"$tempdir\\source.7z.001\" -o\"$tempdir\" -y",
             "$folder = Get-ChildItem -Path $tempdir -Directory | Select-Object -First 1",
             "write-host $folder",
